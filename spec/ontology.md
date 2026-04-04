@@ -1,7 +1,5 @@
-<details type="reasoning" done="true" duration="18">
-
 # Ontology Overview
-w
+
 Primafacie defines a semantic ontology of execution moments.
 
 This is **not a severity system**. It is a **cognitive classification system**.

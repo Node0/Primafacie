@@ -1,6 +1,7 @@
 # Rendering Philosophy
 
-Rendering in Primafacie is not decoration. It is the visual encoding of process topology.
+Rendering in Primafacie is not decoration.  
+It is the visual encoding of process topology.
 
 ## Rendered Trace
 
